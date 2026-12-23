@@ -1,0 +1,12 @@
+# Personal configuration and runtime data
+/config/*.yaml
+/config/*.yml
+*.log
+*.pid
+*.bak
+.env.local
+.DS_Store
+/ai-tools/
+# Local distribution archives; keep upstream offline dependencies
+*.tar.gz
+!/upstream/archives/*.tar.gz
